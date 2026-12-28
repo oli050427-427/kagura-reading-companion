@@ -8,4 +8,4 @@
 - `update.json` 是应用检查更新读取的版本信息
 - `reading-companion.apk.b64` 是安装包的 base64 文本，应用下载后解码并校验 SHA-256 再安装
 
-当前版本：3.2
+当前版本：3.3

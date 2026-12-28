@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "3.2",
+  "versionCode": 11,
+  "versionName": "3.3",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "6989337a25f87d4ac095463253477c155b016bd52de941741b8a31ce6d2cb0f7",
-  "notes": "3.2 温柔年轻音色包：听书默认按「年轻温柔慢读」调系统声音，自动挑系统中文女声，慢一点柔一点；另有清亮/沉稳/原声可切换，每种都能试听。这是系统音色调出来的，不是真人原声。"
+  "sha256": "5c97926c1c941cd20f0f3c4ce220ce5d1bf0547c1cd05189f4fe7385e2db65c5",
+  "notes": "3.3 翻页式阅读：左右点按/滑动翻页带滑动动画，点中间呼出菜单，页脚显示页码和进度；听书自动翻页跟随，点小球聊当前页，长按选段陪聊。另修登录绑定：不再打开错误的猜测地址，改为打开 Muse 首页，从 Library/空间打开「陪读小窗测试」再绑定。"
 }
