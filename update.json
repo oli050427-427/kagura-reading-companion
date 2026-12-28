@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0",
+  "versionCode": 8,
+  "versionName": "3.0",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "55bfe2b27d2b90cffe5405475d31eb6a9ce2311dbba78c8c388503a468fe46cc",
-  "notes": "2.0：截屏一次成功；小窗可追问、收藏笔记；人物卡、阅读进度、夜间配色、神乐头像。首次需在应用里登录绑定小窗。"
+  "sha256": "b3e6f8274fc19357fcad3dd5304ae1c99773ba7df5ea0a8218c958e198e9ed5e",
+  "notes": "3.0 阅读器版：导入 TXT/EPUB 或粘贴文本（番茄复制过来），自动分章，书架/目录/书签/字号/夜间；点小球陪聊这一页；新增听书（系统语音朗读、高亮跟随、后台播放、定时关闭）。"
 }
