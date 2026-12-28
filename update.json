@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
+  "sha256": "22c1a683f5855aef9346501bbe5bbcb05c603f6551d855d341c5846386930c27",
+  "notes": "新增应用内检查更新；悬浮窗陪读、圈选分享。"
+}
