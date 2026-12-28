@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "3.5",
-  "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "7d93a6eb54aa4e9d7040b657a87ad58687911e9c45f5a9f504ada8ab6000b0b6",
-  "notes": "3.5 换陪聊通道：跨框架 postMessage 桥，绑定回到私有页（登录后从菜单空间列表打开「Kagura 陪读阅读器」再点就用这一页），公开链接入口已去掉。新增《卡拉马佐夫兄弟》离线知识库80条+逐句注解，点小球先给离线注解。听书修：引擎失败自动换其他引擎并显示诊断，不再误报开始听书。"
+ "versionCode": 14,
+ "versionName": "3.6",
+ "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
+ "sha256": "a40e36ef17b1bb7e44d8538d05ae54aa4c4e0b50af476bde8e0bc4c081b5b3cf",
+ "notes": "3.6 绑定诊断版：状态区实时显示 iframe 层级/host/sandbox、收到过的 message、ping 发出数；清缓存防旧版 Space、多层子框架发 ping、探不到可强制保存这一页兜底，网页导入能调文件选择。阅读 UI 柔化：纸面渐变、圆角胶囊按钮、衬线字体、字号加大一档行距更舒展。离线知识库扩到121条（第一部场面注解为主），别名+意图匹配，逐句注解去模板化。"
 }
