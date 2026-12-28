@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "3.0",
+  "versionCode": 9,
+  "versionName": "3.1",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "b3e6f8274fc19357fcad3dd5304ae1c99773ba7df5ea0a8218c958e198e9ed5e",
-  "notes": "3.0 阅读器版：导入 TXT/EPUB 或粘贴文本（番茄复制过来），自动分章，书架/目录/书签/字号/夜间；点小球陪聊这一页；新增听书（系统语音朗读、高亮跟随、后台播放、定时关闭）。"
+  "sha256": "79e9b9c2895d55a115d486144e4d4610f12fedb21a17ea12c41b5167c255c042",
+  "notes": "3.1 有感情朗读：听书按书中情景调语气——对白/旁白分开读，低语放轻、怒吼抬高、悲伤放慢、问句上扬、省略停顿、说话人音色微调；听书栏显示当前情绪，情感设置可开关和调轻/中/强。"
 }
