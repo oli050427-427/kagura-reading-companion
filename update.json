@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "dafd7ac9f1ee42e14ed1121f77cf01bac55c0018b7ee8f790e0998f60240adab",
-  "notes": "点小球直接在当前页弹陪聊小窗，不跳应用；首次使用先在应用里填一次暗号。圈画分享保留在小窗里。"
+  "sha256": "68efbb847285847b4909c9e5df3939c82c5d39f014dd792fa348929d8fed5171",
+  "notes": "点一下小球，想法直接以文字出现在页面下方，不用再点任何东西；小窗极简不占地方，截屏更稳，小球立体带触感。"
 }
