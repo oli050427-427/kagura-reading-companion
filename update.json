@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "3.4",
+  "versionCode": 13,
+  "versionName": "3.5",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "c8629529d4de3f9d3b67d4aa5ab75131cbeaaa16cc496aaad664d1c2f24e2fa4",
-  "notes": "3.4 修登录绑定：绑定页新增「直达陪读页」，顶层打开「Kagura 陪读阅读器」再点「就用这一页」（从菜单空间列表打开的那页嵌在外壳里探不到通道）；点绑定有检测中/成功/失败反馈，不再没反应。陪聊若返回推理不可用会如实显示卡点。保留翻页、听书音色包和有感情韵律。"
+  "sha256": "7d93a6eb54aa4e9d7040b657a87ad58687911e9c45f5a9f504ada8ab6000b0b6",
+  "notes": "3.5 换陪聊通道：跨框架 postMessage 桥，绑定回到私有页（登录后从菜单空间列表打开「Kagura 陪读阅读器」再点就用这一页），公开链接入口已去掉。新增《卡拉马佐夫兄弟》离线知识库80条+逐句注解，点小球先给离线注解。听书修：引擎失败自动换其他引擎并显示诊断，不再误报开始听书。"
 }
