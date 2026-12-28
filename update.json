@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "3.1",
+  "versionCode": 10,
+  "versionName": "3.2",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "79e9b9c2895d55a115d486144e4d4610f12fedb21a17ea12c41b5167c255c042",
-  "notes": "3.1 有感情朗读：听书按书中情景调语气——对白/旁白分开读，低语放轻、怒吼抬高、悲伤放慢、问句上扬、省略停顿、说话人音色微调；听书栏显示当前情绪，情感设置可开关和调轻/中/强。"
+  "sha256": "6989337a25f87d4ac095463253477c155b016bd52de941741b8a31ce6d2cb0f7",
+  "notes": "3.2 温柔年轻音色包：听书默认按「年轻温柔慢读」调系统声音，自动挑系统中文女声，慢一点柔一点；另有清亮/沉稳/原声可切换，每种都能试听。这是系统音色调出来的，不是真人原声。"
 }
