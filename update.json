@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "3.3",
+  "versionCode": 12,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "5c97926c1c941cd20f0f3c4ce220ce5d1bf0547c1cd05189f4fe7385e2db65c5",
-  "notes": "3.3 翻页式阅读：左右点按/滑动翻页带滑动动画，点中间呼出菜单，页脚显示页码和进度；听书自动翻页跟随，点小球聊当前页，长按选段陪聊。另修登录绑定：不再打开错误的猜测地址，改为打开 Muse 首页，从 Library/空间打开「陪读小窗测试」再绑定。"
+  "sha256": "c8629529d4de3f9d3b67d4aa5ab75131cbeaaa16cc496aaad664d1c2f24e2fa4",
+  "notes": "3.4 修登录绑定：绑定页新增「直达陪读页」，顶层打开「Kagura 陪读阅读器」再点「就用这一页」（从菜单空间列表打开的那页嵌在外壳里探不到通道）；点绑定有检测中/成功/失败反馈，不再没反应。陪聊若返回推理不可用会如实显示卡点。保留翻页、听书音色包和有感情韵律。"
 }
