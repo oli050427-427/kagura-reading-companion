@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/oli050427-427/kagura-reading-companion/main/reading-companion.apk.b64",
-  "sha256": "6d4a97064899570d120ab8c0491ea26ce70f80ef3fcdd037558eca74c9d8a394",
-  "notes": "小球点击动画像面容识别一样：四角括号撑开、圆环荡开，等待时弧线旋转，回复出来收束成对勾。"
+  "sha256": "34901c1cbf3c2c67e761a4c13869d0d55e9f6bac55aee2bfe47d1ff28c9d80a0",
+  "notes": "修截屏要点好几次（改常驻缓存帧，点一次就成）；修小窗注解不出来（WebView保活+卡在哪一步直接显示）。"
 }
